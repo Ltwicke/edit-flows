@@ -1,0 +1,2 @@
+# The alignment of the reverse coupling is known (pure insertions), no Needleman-Wunsch search needed
+_target_: editflows.insertion_task.MissingAligner

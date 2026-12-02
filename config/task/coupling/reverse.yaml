@@ -1,0 +1,7 @@
+_target_: editflows.insertion_task.ReverseCoupling
+
+# Share of the target that the source keeps, drawn per sequence from U(min, max). With g the draw and n_1 the
+# target length, round(n_1 * (1 - g)) random letters are deleted. The BOS is never deleted.
+kept_fraction: [0.5, 0.99]
+
+bos_token: ${eval:'${data.vocab_size} - 1'}

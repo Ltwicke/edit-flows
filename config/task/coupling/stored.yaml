@@ -1,0 +1,9 @@
+_target_: editflows.accordion.StoredCoupling
+
+# A corpus of enlarged targets written by `python scripts/accordion.py expand <insertion run> --tag <tag>`
+path: ???
+
+# Not used to build sources; checked against the range the corpus was made with
+original_fraction: [0.5, 0.99]
+
+bos_token: ${eval:'${data.vocab_size} - 1'}

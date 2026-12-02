@@ -1,0 +1,15 @@
+# @package _global_
+
+# The deletion flow of experiment=deletion-laptop, trained on sources that an insertion flow made instead of
+# fresh uniform insertions: every target comes with stored enlargements (scripts/accordion.py expand).
+#   python train.py experiment=accordion-laptop name=acc-wide task.coupling.path=runs/ecef-wide/accordion/wide.npz \
+#       trainer.max_epochs=60 +trainer.limit_val_batches=12
+# Everything else (model, loss, schedule, optimizer, metrics) is the deletion recipe.
+
+defaults:
+  - deletion-laptop
+  - override /task/coupling: stored
+  - _self_
+
+experiment:
+  name: accordion-laptop
